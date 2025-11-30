@@ -84,10 +84,10 @@ const Index = () => {
             <a href="#features" className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors">Features</a>
             <a href="#modules" className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors">Modules</a>
             <a href="#benefits" className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors">Benefits</a>
-            <Link to="/dashboard">
+            <Link to="/auth">
               <Button variant="outline" size="sm">Login</Button>
             </Link>
-            <Link to="/dashboard">
+            <Link to="/auth">
               <Button size="sm" className="bg-gradient-hero">Get Started</Button>
             </Link>
           </nav>
